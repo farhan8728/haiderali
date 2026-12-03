@@ -2,7 +2,7 @@
 @media(max-width:850px){nav{gap:12px}.about{gap:35px}.cards article{padding:22px 18px}.contact{gap:30px}}
 @media(max-width:700px){.wrap{width:calc(100% - 30px)}.top .wrap{font-size:11px}.topIntro{gap:7px}.topIntro>span{display:none}.topContact{gap:6px;padding:5px 8px}.topNumber small{font-size:9px}.topNumber b{font-size:11px}.topPhone{font-size:16px}.topWhatsApp{width:20px;height:20px;padding-left:6px}header{height:68px}#toggle{display:block}nav{display:none;position:absolute;top:68px;left:0;right:0;background:white;padding:14px 22px;box-shadow:0 12px 20px #14253b18;flex-direction:column;align-items:stretch;gap:0}nav.open{display:flex}nav a{padding:10px;border-bottom:1px solid #eee}.navbtn{text-align:center;margin-top:8px}.hero{padding:58px 0 78px}.heroGrid,.about,.contact,.chambers{grid-template-columns:1fr}.hero h1{font-size:38px}.hero p{font-size:16px}.scales{height:270px;width:260px;margin-top:25px}.scales div{font-size:75px}.factgrid{grid-template-columns:1fr;padding:14px 18px}.factgrid>div{border:0;border-bottom:1px solid #eee;padding:11px 0}.factgrid>div:last-child{border:0}.section{padding:65px 0}.portrait{height:280px}.about h2,.heading h2,.contact h2{font-size:29px}.cards{grid-template-columns:1fr}.cards p{min-height:0}.steps{grid-template-columns:1fr;gap:20px}.band .wrap{align-items:flex-start;flex-direction:column}.hours{flex-direction:column;gap:0}.hours b{text-align:left}.foot{flex-direction:column;text-align:center}.floatwa{right:12px;bottom:12px;padding:10px 14px}}
 
-/* Floating WhatsApp button: left side, above the Netlify badge */
+/* Floating WhatsApp button: left side, above the Netlify badge 
 .floatwa{
   position:fixed !important;
   left:20px !important;
@@ -16,4 +16,19 @@
     right:auto !important;
     bottom:76px !important;
   }
+}
+
+*/
+
+
+/* Keep the floating WhatsApp button fixed on the right and above page badges */
+.floatwa{
+  position:fixed !important;
+  right:20px !important;
+  left:auto !important;
+  bottom:65px !important;
+  z-index:2147483647 !important;
+}
+@media(max-width:700px){
+  .floatwa{right:12px !important;left:auto !important;bottom:12px !important;}
 }
